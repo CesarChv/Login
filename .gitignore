@@ -1,0 +1,50 @@
+# ===== Credenciales y secretos (NUNCA subir) =====
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+*.pem
+*.key
+*.crt
+*.p12
+*secret*
+*credentials*
+service-account*.json
+
+# ===== Python =====
+backend/.venv/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+
+# ===== Node / Frontend =====
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+*.local
+
+# ===== IDEs y editores =====
+.vscode/
+.idea/
+*.swp
+
+# ===== Sistema operativo =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Archivos locales de trabajo =====
+SQL_CREATE_SUPABSE
+.claude/
+
+# ===== Logs y temporales =====
+*.log
+logs/
+tmp/

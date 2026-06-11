@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+# Archivos binarios — no tocar finales de línea
+*.png binary
+*.jpg binary
+*.ico binary
+*.woff binary
+*.woff2 binary
